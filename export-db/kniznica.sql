@@ -45,34 +45,6 @@ INSERT INTO `knihy` VALUES
 (3,'Duna','Herbert',1965,18.00);
 /*!40000 ALTER TABLE `knihy` ENABLE KEYS */;
 UNLOCK TABLES;
-/*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
-
-/*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
-/*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
-/*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
-/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
-/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
-/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
-/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
-
--- Dump completed on 2026-11-29 16:35:42
-/*M!999999\- enable the sandbox mode */ 
--- MariaDB dump 10.19  Distrib 10.11.16-MariaDB, for Win64 (AMD64)
---
--- Host: localhost    Database: kniznica
--- ------------------------------------------------------
--- Server version	10.11.16-MariaDB
-
-/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
-/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
-/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
-/*!40101 SET NAMES utf8mb4 */;
-/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;
-/*!40103 SET TIME_ZONE='+00:00' */;
-/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;
-/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
-/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
-/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
 
 --
 -- Table structure for table `pouzivatelia`
@@ -91,6 +63,22 @@ CREATE TABLE `pouzivatelia` (
   UNIQUE KEY `email` (`email`)
 ) ENGINE=InnoDB AUTO_INCREMENT=16 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `pouzivatelia`
+--
+
+LOCK TABLES `pouzivatelia` WRITE;
+/*!40000 ALTER TABLE `pouzivatelia` DISABLE KEYS */;
+INSERT INTO `pouzivatelia` VALUES
+(10,'Antybura  Anastasiia','antyb06@gmail.com','$2b$10$R8UzDwc.qyAzzNqLtFa1Yei4H45wKETLpv0zQKtBmt4xeqPXKbYUG','2026-11-23 10:18:28'),
+(11,'Pomarenko Ihor','xponomarenko@stuba.sk','$2b$10$OH.HJSI4wBBqJv7yG7Glv.fkVvRen/fj0dKhL1zf.2h1Qf/eatvWW','2026-11-23 10:19:11'),
+(12,'Frants Robert','xfrants@stuba.sk','$2b$10$vvWxp/qL9fAUFO0VQXu5u.Pct3aJCVek6XXZX4BLRAfEt.aSwSdwm','2026-11-23 10:19:53'),
+(13,'Maksym Susik','xsusik@stuba.sk','$2b$10$.QSIe6bmLNkb6aOq.Hrgh.QKrukFefR3wY0WykL9IgxFomNGqEcDW','2026-11-23 10:21:33'),
+(14,'Petrovskyi Yevhenii','xpetrovskyi@stuba.sk','$2b$10$uogn5mC0Li/rRKAS5lxqtuAHEXbRgCz7qdFSkv3hT4ldAo8q455iS','2026-11-23 10:23:05'),
+(15,'Pavlenko Yurii','xpavlenko@stuba.sk','$2b$10$bYae9X6EKK9MVy5WIQhzMuFcR4D.9JeqsOyFhxChz7M7v0zTnGdUC','2026-11-23 10:24:11');
+/*!40000 ALTER TABLE `pouzivatelia` ENABLE KEYS */;
+UNLOCK TABLES;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
 
 /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
@@ -101,4 +89,4 @@ CREATE TABLE `pouzivatelia` (
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-29 16:35:42
+-- Dump completed on 2026-11-29 16:40:41

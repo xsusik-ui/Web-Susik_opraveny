@@ -49,7 +49,7 @@ app.put("/api/knihy/:id", (req, res) => {
     if (!nazov || !autor || !Number.isFinite(Number(rok)) || !Number.isFinite(Number(cena)))
         return res.status(400).send("Neplatne udaje");
 
-    const sql = "UPDATE knihy SET NAZOV = ?, AUTOR = ?, ROK = ?, cena = ? WHERE ID = ?";
+    const sql = "UPDATE knihy SET nazov = ?, autor = ?, rok = ?, cena = ? WHERE id = ?";
     db.query(sql, [nazov, autor, Number(rok), Number(cena), req.params.id], (error, vysledok) => {
         if (error) return res.status(500).send("Chyba SQL");
         if (!vysledok.affectedRows) return res.sendStatus(404);

@@ -186,3 +186,12 @@ select {
 
 .zmena-ceny { margin-bottom: 12px; }
 .zmena-ceny input { padding: 6px; font-size: 16px; width: 110px; }
+
+/* Tmavy rezim (cvicenie 11) */
+body.dark-mode {
+    background-color: #1e293b;
+    color: #f8fafc;
+}
+body.dark-mode table {
+    border-color: #475569;
+}

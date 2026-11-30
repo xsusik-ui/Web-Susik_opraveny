@@ -7,7 +7,7 @@
 </head>
 <body>
     <!-- Верхня панель навігації -->
-    <div id="topbar-placeholder"></div>
+    <div id="topbar-container"></div>
 
     <main>
         <p id="prihlasenyInfo"></p>
@@ -53,15 +53,9 @@
         </table>
     </main>
 
-    <!-- Скрипт завантаження топбару -->
-    <script>
-        fetch('topbar.html')
-            .then(response => response.text())
-            .then(data => {
-                document.getElementById('topbar-placeholder').innerHTML = data;
-            });
-    </script>
-    
+    <!-- Topbar, tema a stav prihlasenia -->
+    <script src="app.js" defer></script>
+
     <!-- Підключаємо логіку таблиці та бази даних -->
     <script src="knihy.js" defer></script>
 </body>

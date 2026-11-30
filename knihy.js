@@ -139,6 +139,22 @@ function nacitajKnihy() {
                     });
                 };
 
+                const pozicatBtn = document.createElement("button");
+                pozicatBtn.textContent = "Pozicat";
+                pozicatBtn.onclick = () => {
+                    fetch("/api/vypozicky", {
+                        method: "POST",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify({ kniha_id: bookId })
+                    })
+                        .then(async res => {
+                            const msg = await res.text();
+                            alert(msg);
+                            if (res.ok) nacitajKnihy();
+                        });
+                };
+
+                bunkaAkcia.appendChild(pozicatBtn);
                 bunkaAkcia.appendChild(zmenaCeny);
                 bunkaAkcia.appendChild(nastavenia);
                 bunkaAkcia.appendChild(tlacidlo);

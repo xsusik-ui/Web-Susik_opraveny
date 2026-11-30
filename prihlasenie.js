@@ -16,7 +16,11 @@ function zobrazStavPrihlasenia() {
     odhlasitBtn.textContent = "Odhlasit sa";
     odhlasitBtn.onclick = () => {
         sessionStorage.removeItem("prihlasenyPouzivatel");
-        vysledokEl.innerHTML = "<p>Boli ste odhlaseny.</p>";
+        // Server vymaze HttpOnly cookie user_id
+        fetch("/api/odhlasenie", { method: "POST" }).then(() => {
+            vysledokEl.innerHTML = "<p>Boli ste odhlaseny.</p>";
+            if (typeof inicializujStav === "function") inicializujStav();
+        });
     };
 
     vysledokEl.appendChild(info);
@@ -51,6 +55,8 @@ prihlasenieForm.addEventListener("submit", async event => {
     sessionStorage.setItem("prihlasenyPouzivatel", JSON.stringify(data.pouzivatel));
     prihlasenieForm.reset();
     zobrazStavPrihlasenia();
+    // Server nastavil HttpOnly cookie - obnovime stav v topbare
+    if (typeof inicializujStav === "function") inicializujStav();
 });
 
 zobrazStavPrihlasenia();
